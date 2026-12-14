@@ -7,7 +7,7 @@ A physician learning the languages and tools of software development, to underst
 
 | Jahr | Jan | Feb | Mär | Apr | Mai | Jun | Jul | Aug | Sep | Okt | Nov | Dez |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **2026** |  | [2](#februar-2026) |  |  |  |  |  |  |  | [8](#oktober-2026) | [6](#november-2026) |  |
+| **2026** |  | [2](#februar-2026) |  |  |  |  |  |  |  | [8](#oktober-2026) | [5](#november-2026) | [1](#dezember-2026) |
 | **2025** | [5](#januar-2025) |  |  |  |  |  |  |  |  |  |  |  |
 | **2024** |  | [4](#februar-2024) | [8](#märz-2024) | [2](#april-2024) | [3](#mai-2024) | [3](#juni-2024) | [3](#juli-2024) | [8](#august-2024) | [3](#september-2024) | [3](#oktober-2024) | [1](#november-2024) | [2](#dezember-2024) |
 | **2023** |  | [14](#februar-2023) |  |  |  |  |  |  | [1](#september-2023) | [5](#oktober-2023) |  |  |
@@ -15,6 +15,24 @@ A physician learning the languages and tools of software development, to underst
 <sub>Zahl = Anzahl Einträge im Monat, Klick springt hin.</sub>
 
 ---
+
+## Dezember 2026
+
+### 14.12.2026
+
+Git: short history of all branches as a graph → `git log --oneline --graph --decorate --all -10`
+
+```bash
+git log --oneline --graph --decorate --all -10
+# --oneline    one line per commit: short hash + first line of the message
+# --graph      draw branches and merges as lines on the left
+# --decorate   show branch/tag names next to their commit, e.g. (HEAD -> main, origin/main)
+# --all        all branches (incl. origin/... = GitHub's), not only the current one
+# -10          only the newest 10 commits
+```
+
+- Read: `*` = commit, `|` `/` `\` = branch lines. `HEAD -> main` = where you are,
+  `origin/main` = GitHub's state as of your last `fetch`/`pull`/`push` (not live).
 
 ## November 2026
 
